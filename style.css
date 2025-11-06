@@ -1,0 +1,160 @@
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif, Arial;
+}
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #0083b0 #ffffff;
+  scroll-snap-type: x mandatory;
+}
+body {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #0083b0 #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #00b4db 0%, #0083b0 100%);
+}
+.flex-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  animation: fadeIn 1s ease-in-out;
+  max-width: 100%;
+  width: 500px;
+  height: auto;
+  padding: 10px;
+  margin: 10px;
+  overflow-x: hidden;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  border: 2px solid #0083b0;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+  gap: clamp(2px, 2.6vw, 5px);
+  margin: 15px 20px;
+  position: relative;
+}
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+  width: 100%;
+}
+form h1 {
+  text-align: center;
+  color: #0083b0;
+  margin-bottom: clamp(0.7rem, 2vw, 1rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 600;
+}
+label {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: transparent;
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-weight: 400;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+input {
+  padding: 10px;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.3s;
+}
+input:focus {
+  border-color: #0083b0;
+}
+.input-group input:focus + label,
+.input-goup input:not(:placeholder-shown) + label {
+  top: 0; /* Move to the top */
+  left: 5px; /* Adjust left position slightly */
+  font-size: 0.75rem; /* Smaller font size when floating */
+  color: #0083b0; /* Color when active/filled */
+  background: #fff; /* Match background to "lift" off the input border */
+  padding: 0 5px; /* Add padding to look clean */
+  transform: translateY(
+    -50%
+  ); /* Center the small label vertically above border */
+}
+button {
+  padding: 10px 15px;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: #fff;
+  background: #0083b0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+button:hover {
+  background: #005f7a;
+}
+button:after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s;
+}
+p {
+  padding: 5px;
+  margin-top: 5px;
+  text-align: center;
+  font-size: clamp(0.8rem, 1.2vw, 1rem);
+  color: #666;
+}
+a {
+  color: #0083b0;
+  text-decoration: none;
+  font-weight: 500;
+}
+a:hover {
+  text-decoration: underline;
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+.social-icons svg {
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  fill: #0083b0;
+  cursor: pointer;
+  max-width: 35px;
+  height: auto;
+  object-fit: cover;
+  transition: color 0.3s;
+}

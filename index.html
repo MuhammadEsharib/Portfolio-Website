@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Esharib | Web Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Muhammad Esharib — aspiring web developer learning HTML, CSS, and programming languages.">
+    <meta name="keywords" content="Web Developer, HTML, CSS, Portfolio, Muhammad Esharib">
+    <meta name="author" content="Muhammad Esharib">
+    <link rel="icon"
+        href="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlYTCg8ETKCFCLf8wqa3hNvbmKbsm1xfMm0Ts-vog8rckz6WkvYxQNMiIQvcRi9eQHBopsFgZU"
+        type="image/x-icon">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="breakpoints.css">
+
+    <!-- 🧪 Assignment #2: “Level Up Portfolio”
+    Goal: Upgrade your previous portfolio page to Intermediate HTML:
+
+   << Requirements: >>
+
+   1 Add <meta> tags for SEO (description, keywords, author)
+   2 Improve <header> and <nav> with semantic headings and real links
+   3 Replace spans with <div> where needed
+   4 Add a section for projects using <article> for each project
+   5 Add embedded video or audio
+   6 Improve your contact form with advanced input types
+   7 Validate your HTML with W3C Validator and fix all errors
+    Bonus:
+   1 Use loading="lazy" for images and iframes
+   2 Use descriptive alt texts for all images
+   3 Add at least one <aside> for extra info (like hobbies or social links) -->
+
+</head>
+
+<body>
+
+    <!-- Grid main container -->
+    <div class="grid-container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>Muhammad Esharib</h1>
+        </header>
+
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger-menu nav-toggle" id="nav-toggle">&#9776;</div>
+        </nav>
+
+        <!-- Main content -->
+        <main class="main">
+            <!-- Home section -->
+            <section id="home">
+                <div class="info">
+                    <p>Hello, I'm a Student. Learning Web Development Course and also other languages like: C language
+                        and
+                        others etc.</p>
+                    <div class="avatar">
+                        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlYTCg8ETKCFCLf8wqa3hNvbmKbsm1xfMm0Ts-vog8rckz6WkvYxQNMiIQvcRi9eQHBopsFgZU"
+                            alt="Profile picture of Muhammad Esharib">
+                    </div>
+                </div>
+            </section>
+
+            <!-- About section -->
+            <section class="table-section" id="about">
+                <div class="table-wrapper">
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Birth-Date</th>
+                                <th>Description</th>
+                                <th>Role</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Muhammad Esharib</td>
+                                <td>29 July 2008</td>
+                                <td>Want to become the real web-developer and to polish my skills by teaching others
+                                </td>
+                                <td>Student</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">&copy; 2025 Muhammad Esharib. All rights reserved.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Projects section -->
+            <section class="projects-section" id="projects">
+
+                <h2>My Projects</h2>
+
+                <!-- Container of projects -->
+                <div class="articles-container blogs cards">
+
+                    <!-- Article of Website Clone (Usability-Website) -->
+                    <article>
+                        <h3>Website Clone</h3>
+                        <p>Built with HTML and CSS. Showcases my skills and projects.</p>
+                        <a href="https://github.com/MuhammadEsharib/Usability-Website-Clone" target="_blank">Review my
+                            code</a>
+                    </article>
+
+                    <!-- Article of Simple Calculator -->
+                    <article>
+                        <h3>Simple calculator</h3>
+                        <p>A functional calculator built with html and CSS.</p>
+                        <a href="https://github.com/MuhammadEsharib/Calculator" target="_blank">Review my
+                            code</a>
+                    </article>
+
+                    <!-- Article of Amazon remade version -->
+                    <article>
+                        <h3>Amazon website remade version.</h3>
+                        <p>An E-commerce website built with html and CSS.</p>
+                        <a href="https://github.com/MuhammadEsharib/Amazon-Web-Remake-1.0" target="_blank">Review my
+                            code</a>
+                    </article>
+
+                    <!-- Article of Nested Flexbox -->
+                    <article>
+                        <h3>Nested Flexbox</h3>
+                        <p>An example of making nested flexbox webpages that helps in responsiveness without writing
+                            many
+                            breakpoints (MediaQueries).</p>
+                        <a href="https://github.com/MuhammadEsharib/Nested-Flexbox" target="_blank">Review my
+                            code</a>
+                    </article>
+
+                    <!-- Article of CV -->
+                    <article>
+                        <h3>Responsive CV</h3>
+                        <p>A Responsive CV built purely with html and CSS.</p>
+                        <a href="https://github.com/MuhammadEsharib/Responsive-CV" target="_blank">Review my
+                            code</a>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Video section -->
+            <section class="embedded-video-section">
+                <br>
+
+                <div class="embedded-videos">
+                    <video width="800" height="auto" src="Video/Golden Brown - The Stranglers.mp4" controls muted loop
+                        autoplay></video>
+                </div>
+                <br>
+
+                <!-- Iframe section -->
+                <div class="iframe-videos">
+                    <iframe src="https://www.youtube.com/embed/luWPBuIeS68?si=668JfXKudik9hSdk"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <br>
+                </div>
+
+            </section>
+
+            <!-- Audio section -->
+            <section class="embedded-audio-section">
+                <br>
+                <div class="audio-container">
+                    <audio controls preload="metadata" loop>
+                        <source src="Audio/fdccompany.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </section>
+
+            <!-- Image section -->
+            <section class="embedded-image-section">
+
+                <!-- Image 1 -->
+                <div class="image-container"><br>
+                    <img loading="lazy" src="Image/guillaume-bleyer-Mp4yCGNtO6s-unsplash.jpg"
+                        alt="nature image of guillaume-bleyer" width="100%" height="700">
+                </div>
+
+                <!-- Image 2 -->
+                <div class="image-container"><br>
+                    <img loading="lazy" src="Image/hanna-lazar-4VPNxV9C34w-unsplash.jpg"
+                        alt="nature image of hanna-lazar" width="100%" height="700">
+                </div>
+
+                <!-- Image 3 -->
+                <div class="image-container"><br>
+                    <img loading="lazy" src="Image/malia-moore-x4M0svLaLWg-unsplash.jpg"
+                        alt="nature image of malia-moore" width="100%" height="700">
+                </div>
+
+                <!-- Image 4 -->
+                <div class="image-container">
+                    <br>
+                    <img loading="lazy" src="Image/milin-john-HpoRkAVQ4ag-unsplash.jpg"
+                        alt="dark night nature image of milin-john" width="100%" height="700">
+                </div>
+
+            </section>
+
+            <!-- Contact section -->
+            <section class="flex-container" id="contact">
+
+                <!-- Form section -->
+                <form action="#">
+
+                    <!-- Heading -->
+                    <h2>Contact Form</h2>
+
+                    <!-- Name -->
+                    <div class="input-group">
+                        <input type="text" placeholder="Enter your name" maxlength="18" required>
+                        <label for="name">Name:</label>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="input-group">
+                        <input type="email" placeholder="Enter your email" maxlength="70" required>
+                        <label for="email">Email:</label>
+                    </div>
+
+                    <!-- Url -->
+                    <div class="input-group">
+                        <input type="url" placeholder="https://example.com" maxlength="70" autocomplete="url"
+                            inputmode="url" title="Include http:// or https:// (e.g. https://example.com)">
+                        <label for="url">Website (optional):</label>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="msg-group">
+                        <textarea name="textarea" id="message" title="Give your feedback" placeholder=" "></textarea>
+                        <label for="msg">Message:</label>
+                    </div>
+
+                    <!-- Submit button -->
+                    <div class="submit-button">
+                        <button type="submit">Submit</button>
+                    </div>
+
+                </form>
+
+            </section>
+
+        </main>
+
+        <!-- Footer section -->
+        <footer>
+            <p>&copy; 2025 Muhammad Esharib. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
